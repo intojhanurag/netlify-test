@@ -1,0 +1,20 @@
+{
+  "name": "netlify-edge-test",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "mastra build",
+    "test:serverless": "node verify.mjs serverless",
+    "test:edge": "node verify.mjs edge"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@mastra/deployer-netlify": "latest",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "mastra": "latest",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.19.7"
+  }
+}

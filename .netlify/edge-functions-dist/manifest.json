@@ -1,0 +1,1 @@
+{"bundles":[{"asset":"a2d6a03c6b3ffb0a4fe0970c8f158389e950d416be08d2b347b0557476db01d1.eszip","format":"eszip2"}],"routes":[{"function":"index","pattern":"^(?:/(.*))/?$","excluded_patterns":[],"path":"/*"}],"post_cache_routes":[],"bundler_version":"14.9.5","layers":[],"import_map":"netlify:import-map","function_config":{}}
